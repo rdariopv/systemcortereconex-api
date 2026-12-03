@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+.git/
+TestResults/
+*.routerdb
+*.osm.pbf
+uploads/

@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: systemcortereconex-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        sync: false
+      - key: Jwt__SigningKey
+        sync: false
+      - key: SoapInstitutional__EndpointUrl
+        value: http://181.115.147.222/wsqrtest/wsbs.asmx
+      - key: DemoSimulation__Habilitado
+        value: "true"
+      - key: ITINERO_ROUTERDB_URL
+        sync: false

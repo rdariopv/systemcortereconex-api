@@ -1,0 +1,3294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://activebs.net/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" targetNamespace="http://activebs.net/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://activebs.net/">
+      <s:element name="BSEMW_obtenerDatEmpresa">
+        <s:complexType />
+      </s:element>
+      <s:element name="BSEMW_obtenerDatEmpresaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSEMW_obtenerDatEmpresaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSOBW_obtenerObservacionCero">
+        <s:complexType />
+      </s:element>
+      <s:element name="BSOBW_obtenerObservacionCeroResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSOBW_obtenerObservacionCeroResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSOBW_obtenerObservacion">
+        <s:complexType />
+      </s:element>
+      <s:element name="BSOBW_obtenerObservacionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSOBW_obtenerObservacionResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSOBW_LinkQR">
+        <s:complexType />
+      </s:element>
+      <s:element name="BSOBW_LinkQRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSOBW_LinkQRResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSOBW_LinkFOTO">
+        <s:complexType />
+      </s:element>
+      <s:element name="BSOBW_LinkFOTOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSOBW_LinkFOTOResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSCCW_obtenerCentroCobranza">
+        <s:complexType />
+      </s:element>
+      <s:element name="BSCCW_obtenerCentroCobranzaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSCCW_obtenerCentroCobranzaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSZON_obtenerZonas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSZON_obtenerZonasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSZON_obtenerZonasResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSTAW_obtenerTarifa">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSTAW_obtenerTarifaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSTAW_obtenerTarifaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_obtenerHeaderAvisos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liZona" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liRango" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_obtenerHeaderAvisosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSHPW_obtenerHeaderAvisosResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSDPW_obtenerDetalleAvisos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liZona" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liRango" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSDPW_obtenerDetalleAvisosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSDPW_obtenerDetalleAvisosResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSDPW_obtenerDetalleHistoricoAvisos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liZona" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liRango" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSDPW_obtenerDetalleHistoricoAvisosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BSDPW_obtenerDetalleHistoricoAvisosResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="C01MaximaFechaAvisoGenerado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="C01MaximaFechaAvisoGeneradoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="C01MaximaFechaAvisoGeneradoResult" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="C02MaximaLectura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNmed" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="C02MaximaLecturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="C02MaximaLecturaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="C03CalcularConsumoM3">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcat" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liM3re" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="C03CalcularConsumoM3Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="C03CalcularConsumoM3Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarAvisoHead">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liLact" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCons" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFfin" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liImco" type="s:double" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCobs" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStad" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfLati" type="s:double" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfLogi" type="s:double" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarAvisoHeadResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BSHPW_ActualizarAvisoHeadResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarAvisoDetalle">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCant" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfPuni" type="s:double" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfImpt" type="s:double" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarAvisoDetalleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BSHPW_ActualizarAvisoDetalleResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarEstado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStad" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarEstadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BSHPW_ActualizarEstadoResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarDetalleStat">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNtpo" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStat" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarDetalleStatResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BSHPW_ActualizarDetalleStatResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarDetalleStatxNhpf">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStat" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarDetalleStatxNhpfResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BSHPW_ActualizarDetalleStatxNhpfResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarHistoricoStatxNhpf">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStat" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BSHPW_ActualizarHistoricoStatxNhpfResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BSHPW_ActualizarHistoricoStatxNhpfResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VRLOG_grabarLogERROR">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lsTOKEN" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsERROR" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VRLOG_grabarLogERRORResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="W1BSPFM_obtenerDatEmpresa">
+        <s:complexType />
+      </s:element>
+      <s:element name="W1BSPFM_obtenerDatEmpresaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W1BSPFM_obtenerDatEmpresaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2BSRUT_ObtenerRutas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2BSRUT_ObtenerRutasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W2BSRUT_ObtenerRutasResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3BSCON_obtenerObservacion">
+        <s:complexType />
+      </s:element>
+      <s:element name="W3BSCON_obtenerObservacionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W3BSCON_obtenerObservacionResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4BSLEC_ALecturarxRuta">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liRango" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4BSLEC_ALecturarxRutaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W4BSLEC_ALecturarxRutaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W5BSLEC_ActualizarEstado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNlec" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liVial" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W5BSLEC_ActualizarEstadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="W5BSLEC_ActualizarEstadoResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W6BSLEC_UpdateNewLectura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNlec" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liLact" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCobs" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFfin" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfLati" type="s:double" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfLogi" type="s:double" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W6BSLEC_UpdateNewLecturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="W6BSLEC_UpdateNewLecturaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W7BSHPF_obtenerHeaderAviso">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W7BSHPF_obtenerHeaderAvisoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W7BSHPF_obtenerHeaderAvisoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W8BSHPF_obtenerDetalleAviso">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W8BSHPF_obtenerDetalleAvisoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W8BSHPF_obtenerDetalleAvisoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W9BSHPF_obtenerHistoricoAviso">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W9BSHPF_obtenerHistoricoAvisoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W9BSHPF_obtenerHistoricoAvisoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarFotoLectura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsFileType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsFileName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fileBytes" type="s:base64Binary" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarFotoLecturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegistrarFotoLecturaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerRegistroNcnt">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerRegistroNcntResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerRegistroNcntResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerRegistroCodf">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liCodf" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerRegistroCodfResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerRegistroCodfResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerAsociadosDS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsNomb" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsDide" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerAsociadosDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerAsociadosDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDeudaSocioDS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDeudaSocioDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDeudaSocioDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MostrarDeudaSocio">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MostrarDeudaSocioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MostrarDeudaSocioResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MostrarUltimoPago">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MostrarUltimoPagoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MostrarUltimoPagoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerConcepto">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liPref" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerConceptoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="obtenerConceptoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W0Corte_ObtenerRutas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W0Corte_ObtenerRutasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W0Corte_ObtenerRutasResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W1Corte_ObtenerRutasSinCortar">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W1Corte_ObtenerRutasSinCortarResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W1Corte_ObtenerRutasSinCortarResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_ReporteParaCortes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_ReporteParaCortesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W2Corte_ReporteParaCortesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_MisCortes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liOrde" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_MisCortesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W2Corte_MisCortesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_ReporteParaCortesSinObserv">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_ReporteParaCortesSinObservResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W2Corte_ReporteParaCortesSinObservResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_ReporteParaCortesSIG">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W2Corte_ReporteParaCortesSIGResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W2Corte_ReporteParaCortesSIGResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3Corte_UpdateCorte">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcoc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCemc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFcor" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liPres" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCobc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liLcor" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3Corte_UpdateCorteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="W3Corte_UpdateCorteResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3Corte_UpdateCObserva">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcoc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCobs" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsdCobs" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3Corte_UpdateCObservaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="W3Corte_UpdateCObservaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3Corte_GeneraCorte">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ldFcor" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W3Corte_GeneraCorteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="W3Corte_GeneraCorteResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4Recox_ReporteParaReconxCpago">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4Recox_ReporteParaReconxCpagoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W4Recox_ReporteParaReconxCpagoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4Recox_ReporteParaReconx">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4Recox_ReporteParaReconxResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W4Recox_ReporteParaReconxResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4Recox_MisReconexiones">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCper" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liOrde" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W4Recox_MisReconexionesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="W4Recox_MisReconexionesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W5Recox_UpdateReconexion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcoc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCemc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFrec" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCobr" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liLrec" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNofn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsAppName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="W5Recox_UpdateReconexionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="W5Recox_UpdateReconexionResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="O1_obtenerEnInspeccion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ldFini" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFfin" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStad" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="O1_obtenerEnInspeccionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="O1_obtenerEnInspeccionResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="M1ImprimirVoto">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="M1ImprimirVotoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="M1ImprimirVotoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="M2RegistrarVoto">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="M2RegistrarVotoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="M2RegistrarVotoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDetallexCategoria">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liMesf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liNcat" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liDeta" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDetallexCategoriaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDetallexCategoriaResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerEmpresaBSPMEDS">
+        <s:complexType />
+      </s:element>
+      <s:element name="obtenerEmpresaBSPMEDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="obtenerEmpresaBSPMEDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerRutasParaSubirCobros">
+        <s:complexType />
+      </s:element>
+      <s:element name="ObtenerRutasParaSubirCobrosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerRutasParaSubirCobrosResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerRutasParaSubirCobrosSF">
+        <s:complexType />
+      </s:element>
+      <s:element name="ObtenerRutasParaSubirCobrosSFResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerRutasParaSubirCobrosSFResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D1_obtenerCobFacWeb">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D1_obtenerCobFacWebResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="D1_obtenerCobFacWebResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D2_obtenerCobDetDS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D2_obtenerCobDetDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="D2_obtenerCobDetDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D3_obtenerCobLotDS">
+        <s:complexType />
+      </s:element>
+      <s:element name="D3_obtenerCobLotDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="D3_obtenerCobLotDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D4_obtenerBajaFacDS">
+        <s:complexType />
+      </s:element>
+      <s:element name="D4_obtenerBajaFacDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="D4_obtenerBajaFacDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D5_ActualizaSTAC">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStad" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D5_ActualizaSTACResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="D5_ActualizaSTACResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D6_obtenerCobFacSFWeb">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D6_obtenerCobFacSFWebResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="D6_obtenerCobFacSFWebResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D7_obtenerCobDetSFDS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNrut" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="D7_obtenerCobDetSFDSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="D7_obtenerCobDetSFDSResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P1_ActualizaEstadoCobrosFecha">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ldFtra" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P1_ActualizaEstadoCobrosFechaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="P1_ActualizaEstadoCobrosFechaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P2_grabarCobranzaWS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNtpc" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liTipo" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfImpt" type="s:decimal" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFpag" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsHpag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lcTpag" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCefi" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCage" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCcaj" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStad" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStat" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liRide" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P2_grabarCobranzaWSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="P2_grabarCobranzaWSResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P2_grabarCobranzaNhpfWS">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="liNhpf" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liTipo" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="lfImpt" type="s:decimal" />
+            <s:element minOccurs="1" maxOccurs="1" name="ldFpag" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="lsHpag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lcTpag" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCefi" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCage" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liCcaj" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStad" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liStat" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="liRide" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P2_grabarCobranzaNhpfWSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="P2_grabarCobranzaNhpfWSResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="P3_BorrarMarcaAnuladoWS">
+        <s:complexType />
+      </s:element>
+      <s:element name="P3_BorrarMarcaAnuladoWSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="P3_BorrarMarcaAnuladoWSResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="BSEMW_obtenerDatEmpresaSoapIn">
+    <wsdl:part name="parameters" element="tns:BSEMW_obtenerDatEmpresa" />
+  </wsdl:message>
+  <wsdl:message name="BSEMW_obtenerDatEmpresaSoapOut">
+    <wsdl:part name="parameters" element="tns:BSEMW_obtenerDatEmpresaResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_obtenerObservacionCeroSoapIn">
+    <wsdl:part name="parameters" element="tns:BSOBW_obtenerObservacionCero" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_obtenerObservacionCeroSoapOut">
+    <wsdl:part name="parameters" element="tns:BSOBW_obtenerObservacionCeroResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_obtenerObservacionSoapIn">
+    <wsdl:part name="parameters" element="tns:BSOBW_obtenerObservacion" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_obtenerObservacionSoapOut">
+    <wsdl:part name="parameters" element="tns:BSOBW_obtenerObservacionResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_LinkQRSoapIn">
+    <wsdl:part name="parameters" element="tns:BSOBW_LinkQR" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_LinkQRSoapOut">
+    <wsdl:part name="parameters" element="tns:BSOBW_LinkQRResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_LinkFOTOSoapIn">
+    <wsdl:part name="parameters" element="tns:BSOBW_LinkFOTO" />
+  </wsdl:message>
+  <wsdl:message name="BSOBW_LinkFOTOSoapOut">
+    <wsdl:part name="parameters" element="tns:BSOBW_LinkFOTOResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSCCW_obtenerCentroCobranzaSoapIn">
+    <wsdl:part name="parameters" element="tns:BSCCW_obtenerCentroCobranza" />
+  </wsdl:message>
+  <wsdl:message name="BSCCW_obtenerCentroCobranzaSoapOut">
+    <wsdl:part name="parameters" element="tns:BSCCW_obtenerCentroCobranzaResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSZON_obtenerZonasSoapIn">
+    <wsdl:part name="parameters" element="tns:BSZON_obtenerZonas" />
+  </wsdl:message>
+  <wsdl:message name="BSZON_obtenerZonasSoapOut">
+    <wsdl:part name="parameters" element="tns:BSZON_obtenerZonasResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSTAW_obtenerTarifaSoapIn">
+    <wsdl:part name="parameters" element="tns:BSTAW_obtenerTarifa" />
+  </wsdl:message>
+  <wsdl:message name="BSTAW_obtenerTarifaSoapOut">
+    <wsdl:part name="parameters" element="tns:BSTAW_obtenerTarifaResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_obtenerHeaderAvisosSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_obtenerHeaderAvisos" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_obtenerHeaderAvisosSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_obtenerHeaderAvisosResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSDPW_obtenerDetalleAvisosSoapIn">
+    <wsdl:part name="parameters" element="tns:BSDPW_obtenerDetalleAvisos" />
+  </wsdl:message>
+  <wsdl:message name="BSDPW_obtenerDetalleAvisosSoapOut">
+    <wsdl:part name="parameters" element="tns:BSDPW_obtenerDetalleAvisosResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSDPW_obtenerDetalleHistoricoAvisosSoapIn">
+    <wsdl:part name="parameters" element="tns:BSDPW_obtenerDetalleHistoricoAvisos" />
+  </wsdl:message>
+  <wsdl:message name="BSDPW_obtenerDetalleHistoricoAvisosSoapOut">
+    <wsdl:part name="parameters" element="tns:BSDPW_obtenerDetalleHistoricoAvisosResponse" />
+  </wsdl:message>
+  <wsdl:message name="C01MaximaFechaAvisoGeneradoSoapIn">
+    <wsdl:part name="parameters" element="tns:C01MaximaFechaAvisoGenerado" />
+  </wsdl:message>
+  <wsdl:message name="C01MaximaFechaAvisoGeneradoSoapOut">
+    <wsdl:part name="parameters" element="tns:C01MaximaFechaAvisoGeneradoResponse" />
+  </wsdl:message>
+  <wsdl:message name="C02MaximaLecturaSoapIn">
+    <wsdl:part name="parameters" element="tns:C02MaximaLectura" />
+  </wsdl:message>
+  <wsdl:message name="C02MaximaLecturaSoapOut">
+    <wsdl:part name="parameters" element="tns:C02MaximaLecturaResponse" />
+  </wsdl:message>
+  <wsdl:message name="C03CalcularConsumoM3SoapIn">
+    <wsdl:part name="parameters" element="tns:C03CalcularConsumoM3" />
+  </wsdl:message>
+  <wsdl:message name="C03CalcularConsumoM3SoapOut">
+    <wsdl:part name="parameters" element="tns:C03CalcularConsumoM3Response" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarAvisoHeadSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarAvisoHead" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarAvisoHeadSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarAvisoHeadResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarAvisoDetalleSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarAvisoDetalle" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarAvisoDetalleSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarAvisoDetalleResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarEstadoSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarEstado" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarEstadoSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarEstadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarDetalleStatSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarDetalleStat" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarDetalleStatSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarDetalleStatResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarDetalleStatxNhpfSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarDetalleStatxNhpf" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarDetalleStatxNhpfSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarDetalleStatxNhpfResponse" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarHistoricoStatxNhpfSoapIn">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarHistoricoStatxNhpf" />
+  </wsdl:message>
+  <wsdl:message name="BSHPW_ActualizarHistoricoStatxNhpfSoapOut">
+    <wsdl:part name="parameters" element="tns:BSHPW_ActualizarHistoricoStatxNhpfResponse" />
+  </wsdl:message>
+  <wsdl:message name="VRLOG_grabarLogERRORSoapIn">
+    <wsdl:part name="parameters" element="tns:VRLOG_grabarLogERROR" />
+  </wsdl:message>
+  <wsdl:message name="VRLOG_grabarLogERRORSoapOut">
+    <wsdl:part name="parameters" element="tns:VRLOG_grabarLogERRORResponse" />
+  </wsdl:message>
+  <wsdl:message name="W1BSPFM_obtenerDatEmpresaSoapIn">
+    <wsdl:part name="parameters" element="tns:W1BSPFM_obtenerDatEmpresa" />
+  </wsdl:message>
+  <wsdl:message name="W1BSPFM_obtenerDatEmpresaSoapOut">
+    <wsdl:part name="parameters" element="tns:W1BSPFM_obtenerDatEmpresaResponse" />
+  </wsdl:message>
+  <wsdl:message name="W2BSRUT_ObtenerRutasSoapIn">
+    <wsdl:part name="parameters" element="tns:W2BSRUT_ObtenerRutas" />
+  </wsdl:message>
+  <wsdl:message name="W2BSRUT_ObtenerRutasSoapOut">
+    <wsdl:part name="parameters" element="tns:W2BSRUT_ObtenerRutasResponse" />
+  </wsdl:message>
+  <wsdl:message name="W3BSCON_obtenerObservacionSoapIn">
+    <wsdl:part name="parameters" element="tns:W3BSCON_obtenerObservacion" />
+  </wsdl:message>
+  <wsdl:message name="W3BSCON_obtenerObservacionSoapOut">
+    <wsdl:part name="parameters" element="tns:W3BSCON_obtenerObservacionResponse" />
+  </wsdl:message>
+  <wsdl:message name="W4BSLEC_ALecturarxRutaSoapIn">
+    <wsdl:part name="parameters" element="tns:W4BSLEC_ALecturarxRuta" />
+  </wsdl:message>
+  <wsdl:message name="W4BSLEC_ALecturarxRutaSoapOut">
+    <wsdl:part name="parameters" element="tns:W4BSLEC_ALecturarxRutaResponse" />
+  </wsdl:message>
+  <wsdl:message name="W5BSLEC_ActualizarEstadoSoapIn">
+    <wsdl:part name="parameters" element="tns:W5BSLEC_ActualizarEstado" />
+  </wsdl:message>
+  <wsdl:message name="W5BSLEC_ActualizarEstadoSoapOut">
+    <wsdl:part name="parameters" element="tns:W5BSLEC_ActualizarEstadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="W6BSLEC_UpdateNewLecturaSoapIn">
+    <wsdl:part name="parameters" element="tns:W6BSLEC_UpdateNewLectura" />
+  </wsdl:message>
+  <wsdl:message name="W6BSLEC_UpdateNewLecturaSoapOut">
+    <wsdl:part name="parameters" element="tns:W6BSLEC_UpdateNewLecturaResponse" />
+  </wsdl:message>
+  <wsdl:message name="W7BSHPF_obtenerHeaderAvisoSoapIn">
+    <wsdl:part name="parameters" element="tns:W7BSHPF_obtenerHeaderAviso" />
+  </wsdl:message>
+  <wsdl:message name="W7BSHPF_obtenerHeaderAvisoSoapOut">
+    <wsdl:part name="parameters" element="tns:W7BSHPF_obtenerHeaderAvisoResponse" />
+  </wsdl:message>
+  <wsdl:message name="W8BSHPF_obtenerDetalleAvisoSoapIn">
+    <wsdl:part name="parameters" element="tns:W8BSHPF_obtenerDetalleAviso" />
+  </wsdl:message>
+  <wsdl:message name="W8BSHPF_obtenerDetalleAvisoSoapOut">
+    <wsdl:part name="parameters" element="tns:W8BSHPF_obtenerDetalleAvisoResponse" />
+  </wsdl:message>
+  <wsdl:message name="W9BSHPF_obtenerHistoricoAvisoSoapIn">
+    <wsdl:part name="parameters" element="tns:W9BSHPF_obtenerHistoricoAviso" />
+  </wsdl:message>
+  <wsdl:message name="W9BSHPF_obtenerHistoricoAvisoSoapOut">
+    <wsdl:part name="parameters" element="tns:W9BSHPF_obtenerHistoricoAvisoResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarFotoLecturaSoapIn">
+    <wsdl:part name="parameters" element="tns:RegistrarFotoLectura" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarFotoLecturaSoapOut">
+    <wsdl:part name="parameters" element="tns:RegistrarFotoLecturaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRegistroNcntSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerRegistroNcnt" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRegistroNcntSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerRegistroNcntResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRegistroCodfSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerRegistroCodf" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRegistroCodfSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerRegistroCodfResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerAsociadosDSSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerAsociadosDS" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerAsociadosDSSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerAsociadosDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDeudaSocioDSSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDeudaSocioDS" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDeudaSocioDSSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDeudaSocioDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="MostrarDeudaSocioSoapIn">
+    <wsdl:part name="parameters" element="tns:MostrarDeudaSocio" />
+  </wsdl:message>
+  <wsdl:message name="MostrarDeudaSocioSoapOut">
+    <wsdl:part name="parameters" element="tns:MostrarDeudaSocioResponse" />
+  </wsdl:message>
+  <wsdl:message name="MostrarUltimoPagoSoapIn">
+    <wsdl:part name="parameters" element="tns:MostrarUltimoPago" />
+  </wsdl:message>
+  <wsdl:message name="MostrarUltimoPagoSoapOut">
+    <wsdl:part name="parameters" element="tns:MostrarUltimoPagoResponse" />
+  </wsdl:message>
+  <wsdl:message name="obtenerConceptoSoapIn">
+    <wsdl:part name="parameters" element="tns:obtenerConcepto" />
+  </wsdl:message>
+  <wsdl:message name="obtenerConceptoSoapOut">
+    <wsdl:part name="parameters" element="tns:obtenerConceptoResponse" />
+  </wsdl:message>
+  <wsdl:message name="W0Corte_ObtenerRutasSoapIn">
+    <wsdl:part name="parameters" element="tns:W0Corte_ObtenerRutas" />
+  </wsdl:message>
+  <wsdl:message name="W0Corte_ObtenerRutasSoapOut">
+    <wsdl:part name="parameters" element="tns:W0Corte_ObtenerRutasResponse" />
+  </wsdl:message>
+  <wsdl:message name="W1Corte_ObtenerRutasSinCortarSoapIn">
+    <wsdl:part name="parameters" element="tns:W1Corte_ObtenerRutasSinCortar" />
+  </wsdl:message>
+  <wsdl:message name="W1Corte_ObtenerRutasSinCortarSoapOut">
+    <wsdl:part name="parameters" element="tns:W1Corte_ObtenerRutasSinCortarResponse" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_ReporteParaCortesSoapIn">
+    <wsdl:part name="parameters" element="tns:W2Corte_ReporteParaCortes" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_ReporteParaCortesSoapOut">
+    <wsdl:part name="parameters" element="tns:W2Corte_ReporteParaCortesResponse" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_MisCortesSoapIn">
+    <wsdl:part name="parameters" element="tns:W2Corte_MisCortes" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_MisCortesSoapOut">
+    <wsdl:part name="parameters" element="tns:W2Corte_MisCortesResponse" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_ReporteParaCortesSinObservSoapIn">
+    <wsdl:part name="parameters" element="tns:W2Corte_ReporteParaCortesSinObserv" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_ReporteParaCortesSinObservSoapOut">
+    <wsdl:part name="parameters" element="tns:W2Corte_ReporteParaCortesSinObservResponse" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_ReporteParaCortesSIGSoapIn">
+    <wsdl:part name="parameters" element="tns:W2Corte_ReporteParaCortesSIG" />
+  </wsdl:message>
+  <wsdl:message name="W2Corte_ReporteParaCortesSIGSoapOut">
+    <wsdl:part name="parameters" element="tns:W2Corte_ReporteParaCortesSIGResponse" />
+  </wsdl:message>
+  <wsdl:message name="W3Corte_UpdateCorteSoapIn">
+    <wsdl:part name="parameters" element="tns:W3Corte_UpdateCorte" />
+  </wsdl:message>
+  <wsdl:message name="W3Corte_UpdateCorteSoapOut">
+    <wsdl:part name="parameters" element="tns:W3Corte_UpdateCorteResponse" />
+  </wsdl:message>
+  <wsdl:message name="W3Corte_UpdateCObservaSoapIn">
+    <wsdl:part name="parameters" element="tns:W3Corte_UpdateCObserva" />
+  </wsdl:message>
+  <wsdl:message name="W3Corte_UpdateCObservaSoapOut">
+    <wsdl:part name="parameters" element="tns:W3Corte_UpdateCObservaResponse" />
+  </wsdl:message>
+  <wsdl:message name="W3Corte_GeneraCorteSoapIn">
+    <wsdl:part name="parameters" element="tns:W3Corte_GeneraCorte" />
+  </wsdl:message>
+  <wsdl:message name="W3Corte_GeneraCorteSoapOut">
+    <wsdl:part name="parameters" element="tns:W3Corte_GeneraCorteResponse" />
+  </wsdl:message>
+  <wsdl:message name="W4Recox_ReporteParaReconxCpagoSoapIn">
+    <wsdl:part name="parameters" element="tns:W4Recox_ReporteParaReconxCpago" />
+  </wsdl:message>
+  <wsdl:message name="W4Recox_ReporteParaReconxCpagoSoapOut">
+    <wsdl:part name="parameters" element="tns:W4Recox_ReporteParaReconxCpagoResponse" />
+  </wsdl:message>
+  <wsdl:message name="W4Recox_ReporteParaReconxSoapIn">
+    <wsdl:part name="parameters" element="tns:W4Recox_ReporteParaReconx" />
+  </wsdl:message>
+  <wsdl:message name="W4Recox_ReporteParaReconxSoapOut">
+    <wsdl:part name="parameters" element="tns:W4Recox_ReporteParaReconxResponse" />
+  </wsdl:message>
+  <wsdl:message name="W4Recox_MisReconexionesSoapIn">
+    <wsdl:part name="parameters" element="tns:W4Recox_MisReconexiones" />
+  </wsdl:message>
+  <wsdl:message name="W4Recox_MisReconexionesSoapOut">
+    <wsdl:part name="parameters" element="tns:W4Recox_MisReconexionesResponse" />
+  </wsdl:message>
+  <wsdl:message name="W5Recox_UpdateReconexionSoapIn">
+    <wsdl:part name="parameters" element="tns:W5Recox_UpdateReconexion" />
+  </wsdl:message>
+  <wsdl:message name="W5Recox_UpdateReconexionSoapOut">
+    <wsdl:part name="parameters" element="tns:W5Recox_UpdateReconexionResponse" />
+  </wsdl:message>
+  <wsdl:message name="O1_obtenerEnInspeccionSoapIn">
+    <wsdl:part name="parameters" element="tns:O1_obtenerEnInspeccion" />
+  </wsdl:message>
+  <wsdl:message name="O1_obtenerEnInspeccionSoapOut">
+    <wsdl:part name="parameters" element="tns:O1_obtenerEnInspeccionResponse" />
+  </wsdl:message>
+  <wsdl:message name="M1ImprimirVotoSoapIn">
+    <wsdl:part name="parameters" element="tns:M1ImprimirVoto" />
+  </wsdl:message>
+  <wsdl:message name="M1ImprimirVotoSoapOut">
+    <wsdl:part name="parameters" element="tns:M1ImprimirVotoResponse" />
+  </wsdl:message>
+  <wsdl:message name="M2RegistrarVotoSoapIn">
+    <wsdl:part name="parameters" element="tns:M2RegistrarVoto" />
+  </wsdl:message>
+  <wsdl:message name="M2RegistrarVotoSoapOut">
+    <wsdl:part name="parameters" element="tns:M2RegistrarVotoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDetallexCategoriaSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDetallexCategoria" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDetallexCategoriaSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDetallexCategoriaResponse" />
+  </wsdl:message>
+  <wsdl:message name="obtenerEmpresaBSPMEDSSoapIn">
+    <wsdl:part name="parameters" element="tns:obtenerEmpresaBSPMEDS" />
+  </wsdl:message>
+  <wsdl:message name="obtenerEmpresaBSPMEDSSoapOut">
+    <wsdl:part name="parameters" element="tns:obtenerEmpresaBSPMEDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRutasParaSubirCobrosSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerRutasParaSubirCobros" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRutasParaSubirCobrosSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerRutasParaSubirCobrosResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRutasParaSubirCobrosSFSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerRutasParaSubirCobrosSF" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerRutasParaSubirCobrosSFSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerRutasParaSubirCobrosSFResponse" />
+  </wsdl:message>
+  <wsdl:message name="D1_obtenerCobFacWebSoapIn">
+    <wsdl:part name="parameters" element="tns:D1_obtenerCobFacWeb" />
+  </wsdl:message>
+  <wsdl:message name="D1_obtenerCobFacWebSoapOut">
+    <wsdl:part name="parameters" element="tns:D1_obtenerCobFacWebResponse" />
+  </wsdl:message>
+  <wsdl:message name="D2_obtenerCobDetDSSoapIn">
+    <wsdl:part name="parameters" element="tns:D2_obtenerCobDetDS" />
+  </wsdl:message>
+  <wsdl:message name="D2_obtenerCobDetDSSoapOut">
+    <wsdl:part name="parameters" element="tns:D2_obtenerCobDetDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="D3_obtenerCobLotDSSoapIn">
+    <wsdl:part name="parameters" element="tns:D3_obtenerCobLotDS" />
+  </wsdl:message>
+  <wsdl:message name="D3_obtenerCobLotDSSoapOut">
+    <wsdl:part name="parameters" element="tns:D3_obtenerCobLotDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="D4_obtenerBajaFacDSSoapIn">
+    <wsdl:part name="parameters" element="tns:D4_obtenerBajaFacDS" />
+  </wsdl:message>
+  <wsdl:message name="D4_obtenerBajaFacDSSoapOut">
+    <wsdl:part name="parameters" element="tns:D4_obtenerBajaFacDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="D5_ActualizaSTACSoapIn">
+    <wsdl:part name="parameters" element="tns:D5_ActualizaSTAC" />
+  </wsdl:message>
+  <wsdl:message name="D5_ActualizaSTACSoapOut">
+    <wsdl:part name="parameters" element="tns:D5_ActualizaSTACResponse" />
+  </wsdl:message>
+  <wsdl:message name="D6_obtenerCobFacSFWebSoapIn">
+    <wsdl:part name="parameters" element="tns:D6_obtenerCobFacSFWeb" />
+  </wsdl:message>
+  <wsdl:message name="D6_obtenerCobFacSFWebSoapOut">
+    <wsdl:part name="parameters" element="tns:D6_obtenerCobFacSFWebResponse" />
+  </wsdl:message>
+  <wsdl:message name="D7_obtenerCobDetSFDSSoapIn">
+    <wsdl:part name="parameters" element="tns:D7_obtenerCobDetSFDS" />
+  </wsdl:message>
+  <wsdl:message name="D7_obtenerCobDetSFDSSoapOut">
+    <wsdl:part name="parameters" element="tns:D7_obtenerCobDetSFDSResponse" />
+  </wsdl:message>
+  <wsdl:message name="P1_ActualizaEstadoCobrosFechaSoapIn">
+    <wsdl:part name="parameters" element="tns:P1_ActualizaEstadoCobrosFecha" />
+  </wsdl:message>
+  <wsdl:message name="P1_ActualizaEstadoCobrosFechaSoapOut">
+    <wsdl:part name="parameters" element="tns:P1_ActualizaEstadoCobrosFechaResponse" />
+  </wsdl:message>
+  <wsdl:message name="P2_grabarCobranzaWSSoapIn">
+    <wsdl:part name="parameters" element="tns:P2_grabarCobranzaWS" />
+  </wsdl:message>
+  <wsdl:message name="P2_grabarCobranzaWSSoapOut">
+    <wsdl:part name="parameters" element="tns:P2_grabarCobranzaWSResponse" />
+  </wsdl:message>
+  <wsdl:message name="P2_grabarCobranzaNhpfWSSoapIn">
+    <wsdl:part name="parameters" element="tns:P2_grabarCobranzaNhpfWS" />
+  </wsdl:message>
+  <wsdl:message name="P2_grabarCobranzaNhpfWSSoapOut">
+    <wsdl:part name="parameters" element="tns:P2_grabarCobranzaNhpfWSResponse" />
+  </wsdl:message>
+  <wsdl:message name="P3_BorrarMarcaAnuladoWSSoapIn">
+    <wsdl:part name="parameters" element="tns:P3_BorrarMarcaAnuladoWS" />
+  </wsdl:message>
+  <wsdl:message name="P3_BorrarMarcaAnuladoWSSoapOut">
+    <wsdl:part name="parameters" element="tns:P3_BorrarMarcaAnuladoWSResponse" />
+  </wsdl:message>
+  <wsdl:portType name="wsBSSoap">
+    <wsdl:operation name="BSEMW_obtenerDatEmpresa">
+      <wsdl:input message="tns:BSEMW_obtenerDatEmpresaSoapIn" />
+      <wsdl:output message="tns:BSEMW_obtenerDatEmpresaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_obtenerObservacionCero">
+      <wsdl:input message="tns:BSOBW_obtenerObservacionCeroSoapIn" />
+      <wsdl:output message="tns:BSOBW_obtenerObservacionCeroSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_obtenerObservacion">
+      <wsdl:input message="tns:BSOBW_obtenerObservacionSoapIn" />
+      <wsdl:output message="tns:BSOBW_obtenerObservacionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_LinkQR">
+      <wsdl:input message="tns:BSOBW_LinkQRSoapIn" />
+      <wsdl:output message="tns:BSOBW_LinkQRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_LinkFOTO">
+      <wsdl:input message="tns:BSOBW_LinkFOTOSoapIn" />
+      <wsdl:output message="tns:BSOBW_LinkFOTOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSCCW_obtenerCentroCobranza">
+      <wsdl:input message="tns:BSCCW_obtenerCentroCobranzaSoapIn" />
+      <wsdl:output message="tns:BSCCW_obtenerCentroCobranzaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSZON_obtenerZonas">
+      <wsdl:input message="tns:BSZON_obtenerZonasSoapIn" />
+      <wsdl:output message="tns:BSZON_obtenerZonasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSTAW_obtenerTarifa">
+      <wsdl:input message="tns:BSTAW_obtenerTarifaSoapIn" />
+      <wsdl:output message="tns:BSTAW_obtenerTarifaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_obtenerHeaderAvisos">
+      <wsdl:input message="tns:BSHPW_obtenerHeaderAvisosSoapIn" />
+      <wsdl:output message="tns:BSHPW_obtenerHeaderAvisosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSDPW_obtenerDetalleAvisos">
+      <wsdl:input message="tns:BSDPW_obtenerDetalleAvisosSoapIn" />
+      <wsdl:output message="tns:BSDPW_obtenerDetalleAvisosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSDPW_obtenerDetalleHistoricoAvisos">
+      <wsdl:input message="tns:BSDPW_obtenerDetalleHistoricoAvisosSoapIn" />
+      <wsdl:output message="tns:BSDPW_obtenerDetalleHistoricoAvisosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="C01MaximaFechaAvisoGenerado">
+      <wsdl:input message="tns:C01MaximaFechaAvisoGeneradoSoapIn" />
+      <wsdl:output message="tns:C01MaximaFechaAvisoGeneradoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="C02MaximaLectura">
+      <wsdl:input message="tns:C02MaximaLecturaSoapIn" />
+      <wsdl:output message="tns:C02MaximaLecturaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="C03CalcularConsumoM3">
+      <wsdl:input message="tns:C03CalcularConsumoM3SoapIn" />
+      <wsdl:output message="tns:C03CalcularConsumoM3SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarAvisoHead">
+      <wsdl:input message="tns:BSHPW_ActualizarAvisoHeadSoapIn" />
+      <wsdl:output message="tns:BSHPW_ActualizarAvisoHeadSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarAvisoDetalle">
+      <wsdl:input message="tns:BSHPW_ActualizarAvisoDetalleSoapIn" />
+      <wsdl:output message="tns:BSHPW_ActualizarAvisoDetalleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarEstado">
+      <wsdl:input message="tns:BSHPW_ActualizarEstadoSoapIn" />
+      <wsdl:output message="tns:BSHPW_ActualizarEstadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarDetalleStat">
+      <wsdl:input message="tns:BSHPW_ActualizarDetalleStatSoapIn" />
+      <wsdl:output message="tns:BSHPW_ActualizarDetalleStatSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarDetalleStatxNhpf">
+      <wsdl:input message="tns:BSHPW_ActualizarDetalleStatxNhpfSoapIn" />
+      <wsdl:output message="tns:BSHPW_ActualizarDetalleStatxNhpfSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarHistoricoStatxNhpf">
+      <wsdl:input message="tns:BSHPW_ActualizarHistoricoStatxNhpfSoapIn" />
+      <wsdl:output message="tns:BSHPW_ActualizarHistoricoStatxNhpfSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VRLOG_grabarLogERROR">
+      <wsdl:input message="tns:VRLOG_grabarLogERRORSoapIn" />
+      <wsdl:output message="tns:VRLOG_grabarLogERRORSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W1BSPFM_obtenerDatEmpresa">
+      <wsdl:input message="tns:W1BSPFM_obtenerDatEmpresaSoapIn" />
+      <wsdl:output message="tns:W1BSPFM_obtenerDatEmpresaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W2BSRUT_ObtenerRutas">
+      <wsdl:input message="tns:W2BSRUT_ObtenerRutasSoapIn" />
+      <wsdl:output message="tns:W2BSRUT_ObtenerRutasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W3BSCON_obtenerObservacion">
+      <wsdl:input message="tns:W3BSCON_obtenerObservacionSoapIn" />
+      <wsdl:output message="tns:W3BSCON_obtenerObservacionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W4BSLEC_ALecturarxRuta">
+      <wsdl:input message="tns:W4BSLEC_ALecturarxRutaSoapIn" />
+      <wsdl:output message="tns:W4BSLEC_ALecturarxRutaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W5BSLEC_ActualizarEstado">
+      <wsdl:input message="tns:W5BSLEC_ActualizarEstadoSoapIn" />
+      <wsdl:output message="tns:W5BSLEC_ActualizarEstadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W6BSLEC_UpdateNewLectura">
+      <wsdl:input message="tns:W6BSLEC_UpdateNewLecturaSoapIn" />
+      <wsdl:output message="tns:W6BSLEC_UpdateNewLecturaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W7BSHPF_obtenerHeaderAviso">
+      <wsdl:input message="tns:W7BSHPF_obtenerHeaderAvisoSoapIn" />
+      <wsdl:output message="tns:W7BSHPF_obtenerHeaderAvisoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W8BSHPF_obtenerDetalleAviso">
+      <wsdl:input message="tns:W8BSHPF_obtenerDetalleAvisoSoapIn" />
+      <wsdl:output message="tns:W8BSHPF_obtenerDetalleAvisoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W9BSHPF_obtenerHistoricoAviso">
+      <wsdl:input message="tns:W9BSHPF_obtenerHistoricoAvisoSoapIn" />
+      <wsdl:output message="tns:W9BSHPF_obtenerHistoricoAvisoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarFotoLectura">
+      <wsdl:input message="tns:RegistrarFotoLecturaSoapIn" />
+      <wsdl:output message="tns:RegistrarFotoLecturaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRegistroNcnt">
+      <wsdl:input message="tns:ObtenerRegistroNcntSoapIn" />
+      <wsdl:output message="tns:ObtenerRegistroNcntSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRegistroCodf">
+      <wsdl:input message="tns:ObtenerRegistroCodfSoapIn" />
+      <wsdl:output message="tns:ObtenerRegistroCodfSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerAsociadosDS">
+      <wsdl:input message="tns:ObtenerAsociadosDSSoapIn" />
+      <wsdl:output message="tns:ObtenerAsociadosDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDeudaSocioDS">
+      <wsdl:input message="tns:ObtenerDeudaSocioDSSoapIn" />
+      <wsdl:output message="tns:ObtenerDeudaSocioDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MostrarDeudaSocio">
+      <wsdl:input message="tns:MostrarDeudaSocioSoapIn" />
+      <wsdl:output message="tns:MostrarDeudaSocioSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MostrarUltimoPago">
+      <wsdl:input message="tns:MostrarUltimoPagoSoapIn" />
+      <wsdl:output message="tns:MostrarUltimoPagoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="obtenerConcepto">
+      <wsdl:input message="tns:obtenerConceptoSoapIn" />
+      <wsdl:output message="tns:obtenerConceptoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W0Corte_ObtenerRutas">
+      <wsdl:input message="tns:W0Corte_ObtenerRutasSoapIn" />
+      <wsdl:output message="tns:W0Corte_ObtenerRutasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W1Corte_ObtenerRutasSinCortar">
+      <wsdl:input message="tns:W1Corte_ObtenerRutasSinCortarSoapIn" />
+      <wsdl:output message="tns:W1Corte_ObtenerRutasSinCortarSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortes">
+      <wsdl:input message="tns:W2Corte_ReporteParaCortesSoapIn" />
+      <wsdl:output message="tns:W2Corte_ReporteParaCortesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_MisCortes">
+      <wsdl:input message="tns:W2Corte_MisCortesSoapIn" />
+      <wsdl:output message="tns:W2Corte_MisCortesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortesSinObserv">
+      <wsdl:input message="tns:W2Corte_ReporteParaCortesSinObservSoapIn" />
+      <wsdl:output message="tns:W2Corte_ReporteParaCortesSinObservSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortesSIG">
+      <wsdl:input message="tns:W2Corte_ReporteParaCortesSIGSoapIn" />
+      <wsdl:output message="tns:W2Corte_ReporteParaCortesSIGSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_UpdateCorte">
+      <wsdl:input message="tns:W3Corte_UpdateCorteSoapIn" />
+      <wsdl:output message="tns:W3Corte_UpdateCorteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_UpdateCObserva">
+      <wsdl:input message="tns:W3Corte_UpdateCObservaSoapIn" />
+      <wsdl:output message="tns:W3Corte_UpdateCObservaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_GeneraCorte">
+      <wsdl:input message="tns:W3Corte_GeneraCorteSoapIn" />
+      <wsdl:output message="tns:W3Corte_GeneraCorteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_ReporteParaReconxCpago">
+      <wsdl:input message="tns:W4Recox_ReporteParaReconxCpagoSoapIn" />
+      <wsdl:output message="tns:W4Recox_ReporteParaReconxCpagoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_ReporteParaReconx">
+      <wsdl:input message="tns:W4Recox_ReporteParaReconxSoapIn" />
+      <wsdl:output message="tns:W4Recox_ReporteParaReconxSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_MisReconexiones">
+      <wsdl:input message="tns:W4Recox_MisReconexionesSoapIn" />
+      <wsdl:output message="tns:W4Recox_MisReconexionesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="W5Recox_UpdateReconexion">
+      <wsdl:input message="tns:W5Recox_UpdateReconexionSoapIn" />
+      <wsdl:output message="tns:W5Recox_UpdateReconexionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="O1_obtenerEnInspeccion">
+      <wsdl:input message="tns:O1_obtenerEnInspeccionSoapIn" />
+      <wsdl:output message="tns:O1_obtenerEnInspeccionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="M1ImprimirVoto">
+      <wsdl:input message="tns:M1ImprimirVotoSoapIn" />
+      <wsdl:output message="tns:M1ImprimirVotoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="M2RegistrarVoto">
+      <wsdl:input message="tns:M2RegistrarVotoSoapIn" />
+      <wsdl:output message="tns:M2RegistrarVotoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDetallexCategoria">
+      <wsdl:input message="tns:ObtenerDetallexCategoriaSoapIn" />
+      <wsdl:output message="tns:ObtenerDetallexCategoriaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="obtenerEmpresaBSPMEDS">
+      <wsdl:input message="tns:obtenerEmpresaBSPMEDSSoapIn" />
+      <wsdl:output message="tns:obtenerEmpresaBSPMEDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRutasParaSubirCobros">
+      <wsdl:input message="tns:ObtenerRutasParaSubirCobrosSoapIn" />
+      <wsdl:output message="tns:ObtenerRutasParaSubirCobrosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRutasParaSubirCobrosSF">
+      <wsdl:input message="tns:ObtenerRutasParaSubirCobrosSFSoapIn" />
+      <wsdl:output message="tns:ObtenerRutasParaSubirCobrosSFSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D1_obtenerCobFacWeb">
+      <wsdl:input message="tns:D1_obtenerCobFacWebSoapIn" />
+      <wsdl:output message="tns:D1_obtenerCobFacWebSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D2_obtenerCobDetDS">
+      <wsdl:input message="tns:D2_obtenerCobDetDSSoapIn" />
+      <wsdl:output message="tns:D2_obtenerCobDetDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D3_obtenerCobLotDS">
+      <wsdl:input message="tns:D3_obtenerCobLotDSSoapIn" />
+      <wsdl:output message="tns:D3_obtenerCobLotDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D4_obtenerBajaFacDS">
+      <wsdl:input message="tns:D4_obtenerBajaFacDSSoapIn" />
+      <wsdl:output message="tns:D4_obtenerBajaFacDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D5_ActualizaSTAC">
+      <wsdl:input message="tns:D5_ActualizaSTACSoapIn" />
+      <wsdl:output message="tns:D5_ActualizaSTACSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D6_obtenerCobFacSFWeb">
+      <wsdl:input message="tns:D6_obtenerCobFacSFWebSoapIn" />
+      <wsdl:output message="tns:D6_obtenerCobFacSFWebSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="D7_obtenerCobDetSFDS">
+      <wsdl:input message="tns:D7_obtenerCobDetSFDSSoapIn" />
+      <wsdl:output message="tns:D7_obtenerCobDetSFDSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="P1_ActualizaEstadoCobrosFecha">
+      <wsdl:input message="tns:P1_ActualizaEstadoCobrosFechaSoapIn" />
+      <wsdl:output message="tns:P1_ActualizaEstadoCobrosFechaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="P2_grabarCobranzaWS">
+      <wsdl:input message="tns:P2_grabarCobranzaWSSoapIn" />
+      <wsdl:output message="tns:P2_grabarCobranzaWSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="P2_grabarCobranzaNhpfWS">
+      <wsdl:input message="tns:P2_grabarCobranzaNhpfWSSoapIn" />
+      <wsdl:output message="tns:P2_grabarCobranzaNhpfWSSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="P3_BorrarMarcaAnuladoWS">
+      <wsdl:input message="tns:P3_BorrarMarcaAnuladoWSSoapIn" />
+      <wsdl:output message="tns:P3_BorrarMarcaAnuladoWSSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="wsBSSoap" type="tns:wsBSSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="BSEMW_obtenerDatEmpresa">
+      <soap:operation soapAction="http://activebs.net/BSEMW_obtenerDatEmpresa" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_obtenerObservacionCero">
+      <soap:operation soapAction="http://activebs.net/BSOBW_obtenerObservacionCero" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_obtenerObservacion">
+      <soap:operation soapAction="http://activebs.net/BSOBW_obtenerObservacion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_LinkQR">
+      <soap:operation soapAction="http://activebs.net/BSOBW_LinkQR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_LinkFOTO">
+      <soap:operation soapAction="http://activebs.net/BSOBW_LinkFOTO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSCCW_obtenerCentroCobranza">
+      <soap:operation soapAction="http://activebs.net/BSCCW_obtenerCentroCobranza" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSZON_obtenerZonas">
+      <soap:operation soapAction="http://activebs.net/BSZON_obtenerZonas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSTAW_obtenerTarifa">
+      <soap:operation soapAction="http://activebs.net/BSTAW_obtenerTarifa" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_obtenerHeaderAvisos">
+      <soap:operation soapAction="http://activebs.net/BSHPW_obtenerHeaderAvisos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSDPW_obtenerDetalleAvisos">
+      <soap:operation soapAction="http://activebs.net/BSDPW_obtenerDetalleAvisos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSDPW_obtenerDetalleHistoricoAvisos">
+      <soap:operation soapAction="http://activebs.net/BSDPW_obtenerDetalleHistoricoAvisos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="C01MaximaFechaAvisoGenerado">
+      <soap:operation soapAction="http://activebs.net/C01MaximaFechaAvisoGenerado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="C02MaximaLectura">
+      <soap:operation soapAction="http://activebs.net/C02MaximaLectura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="C03CalcularConsumoM3">
+      <soap:operation soapAction="http://activebs.net/C03CalcularConsumoM3" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarAvisoHead">
+      <soap:operation soapAction="http://activebs.net/BSHPW_ActualizarAvisoHead" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarAvisoDetalle">
+      <soap:operation soapAction="http://activebs.net/BSHPW_ActualizarAvisoDetalle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarEstado">
+      <soap:operation soapAction="http://activebs.net/BSHPW_ActualizarEstado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarDetalleStat">
+      <soap:operation soapAction="http://activebs.net/BSHPW_ActualizarDetalleStat" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarDetalleStatxNhpf">
+      <soap:operation soapAction="http://activebs.net/BSHPW_ActualizarDetalleStatxNhpf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarHistoricoStatxNhpf">
+      <soap:operation soapAction="http://activebs.net/BSHPW_ActualizarHistoricoStatxNhpf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VRLOG_grabarLogERROR">
+      <soap:operation soapAction="http://activebs.net/VRLOG_grabarLogERROR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W1BSPFM_obtenerDatEmpresa">
+      <soap:operation soapAction="http://activebs.net/W1BSPFM_obtenerDatEmpresa" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2BSRUT_ObtenerRutas">
+      <soap:operation soapAction="http://activebs.net/W2BSRUT_ObtenerRutas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3BSCON_obtenerObservacion">
+      <soap:operation soapAction="http://activebs.net/W3BSCON_obtenerObservacion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4BSLEC_ALecturarxRuta">
+      <soap:operation soapAction="http://activebs.net/W4BSLEC_ALecturarxRuta" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W5BSLEC_ActualizarEstado">
+      <soap:operation soapAction="http://activebs.net/W5BSLEC_ActualizarEstado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W6BSLEC_UpdateNewLectura">
+      <soap:operation soapAction="http://activebs.net/W6BSLEC_UpdateNewLectura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W7BSHPF_obtenerHeaderAviso">
+      <soap:operation soapAction="http://activebs.net/W7BSHPF_obtenerHeaderAviso" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W8BSHPF_obtenerDetalleAviso">
+      <soap:operation soapAction="http://activebs.net/W8BSHPF_obtenerDetalleAviso" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W9BSHPF_obtenerHistoricoAviso">
+      <soap:operation soapAction="http://activebs.net/W9BSHPF_obtenerHistoricoAviso" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarFotoLectura">
+      <soap:operation soapAction="http://activebs.net/RegistrarFotoLectura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRegistroNcnt">
+      <soap:operation soapAction="http://activebs.net/ObtenerRegistroNcnt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRegistroCodf">
+      <soap:operation soapAction="http://activebs.net/ObtenerRegistroCodf" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerAsociadosDS">
+      <soap:operation soapAction="http://activebs.net/ObtenerAsociadosDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDeudaSocioDS">
+      <soap:operation soapAction="http://activebs.net/ObtenerDeudaSocioDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MostrarDeudaSocio">
+      <soap:operation soapAction="http://activebs.net/MostrarDeudaSocio" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MostrarUltimoPago">
+      <soap:operation soapAction="http://activebs.net/MostrarUltimoPago" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerConcepto">
+      <soap:operation soapAction="http://activebs.net/obtenerConcepto" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W0Corte_ObtenerRutas">
+      <soap:operation soapAction="http://activebs.net/W0Corte_ObtenerRutas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W1Corte_ObtenerRutasSinCortar">
+      <soap:operation soapAction="http://activebs.net/W1Corte_ObtenerRutasSinCortar" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortes">
+      <soap:operation soapAction="http://activebs.net/W2Corte_ReporteParaCortes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_MisCortes">
+      <soap:operation soapAction="http://activebs.net/W2Corte_MisCortes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortesSinObserv">
+      <soap:operation soapAction="http://activebs.net/W2Corte_ReporteParaCortesSinObserv" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortesSIG">
+      <soap:operation soapAction="http://activebs.net/W2Corte_ReporteParaCortesSIG" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_UpdateCorte">
+      <soap:operation soapAction="http://activebs.net/W3Corte_UpdateCorte" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_UpdateCObserva">
+      <soap:operation soapAction="http://activebs.net/W3Corte_UpdateCObserva" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_GeneraCorte">
+      <soap:operation soapAction="http://activebs.net/W3Corte_GeneraCorte" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_ReporteParaReconxCpago">
+      <soap:operation soapAction="http://activebs.net/W4Recox_ReporteParaReconxCpago" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_ReporteParaReconx">
+      <soap:operation soapAction="http://activebs.net/W4Recox_ReporteParaReconx" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_MisReconexiones">
+      <soap:operation soapAction="http://activebs.net/W4Recox_MisReconexiones" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W5Recox_UpdateReconexion">
+      <soap:operation soapAction="http://activebs.net/W5Recox_UpdateReconexion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="O1_obtenerEnInspeccion">
+      <soap:operation soapAction="http://activebs.net/O1_obtenerEnInspeccion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="M1ImprimirVoto">
+      <soap:operation soapAction="http://activebs.net/M1ImprimirVoto" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="M2RegistrarVoto">
+      <soap:operation soapAction="http://activebs.net/M2RegistrarVoto" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDetallexCategoria">
+      <soap:operation soapAction="http://activebs.net/ObtenerDetallexCategoria" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerEmpresaBSPMEDS">
+      <soap:operation soapAction="http://activebs.net/obtenerEmpresaBSPMEDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRutasParaSubirCobros">
+      <soap:operation soapAction="http://activebs.net/ObtenerRutasParaSubirCobros" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRutasParaSubirCobrosSF">
+      <soap:operation soapAction="http://activebs.net/ObtenerRutasParaSubirCobrosSF" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D1_obtenerCobFacWeb">
+      <soap:operation soapAction="http://activebs.net/D1_obtenerCobFacWeb" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D2_obtenerCobDetDS">
+      <soap:operation soapAction="http://activebs.net/D2_obtenerCobDetDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D3_obtenerCobLotDS">
+      <soap:operation soapAction="http://activebs.net/D3_obtenerCobLotDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D4_obtenerBajaFacDS">
+      <soap:operation soapAction="http://activebs.net/D4_obtenerBajaFacDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D5_ActualizaSTAC">
+      <soap:operation soapAction="http://activebs.net/D5_ActualizaSTAC" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D6_obtenerCobFacSFWeb">
+      <soap:operation soapAction="http://activebs.net/D6_obtenerCobFacSFWeb" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D7_obtenerCobDetSFDS">
+      <soap:operation soapAction="http://activebs.net/D7_obtenerCobDetSFDS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P1_ActualizaEstadoCobrosFecha">
+      <soap:operation soapAction="http://activebs.net/P1_ActualizaEstadoCobrosFecha" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P2_grabarCobranzaWS">
+      <soap:operation soapAction="http://activebs.net/P2_grabarCobranzaWS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P2_grabarCobranzaNhpfWS">
+      <soap:operation soapAction="http://activebs.net/P2_grabarCobranzaNhpfWS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P3_BorrarMarcaAnuladoWS">
+      <soap:operation soapAction="http://activebs.net/P3_BorrarMarcaAnuladoWS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="wsBSSoap12" type="tns:wsBSSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="BSEMW_obtenerDatEmpresa">
+      <soap12:operation soapAction="http://activebs.net/BSEMW_obtenerDatEmpresa" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_obtenerObservacionCero">
+      <soap12:operation soapAction="http://activebs.net/BSOBW_obtenerObservacionCero" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_obtenerObservacion">
+      <soap12:operation soapAction="http://activebs.net/BSOBW_obtenerObservacion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_LinkQR">
+      <soap12:operation soapAction="http://activebs.net/BSOBW_LinkQR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSOBW_LinkFOTO">
+      <soap12:operation soapAction="http://activebs.net/BSOBW_LinkFOTO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSCCW_obtenerCentroCobranza">
+      <soap12:operation soapAction="http://activebs.net/BSCCW_obtenerCentroCobranza" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSZON_obtenerZonas">
+      <soap12:operation soapAction="http://activebs.net/BSZON_obtenerZonas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSTAW_obtenerTarifa">
+      <soap12:operation soapAction="http://activebs.net/BSTAW_obtenerTarifa" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_obtenerHeaderAvisos">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_obtenerHeaderAvisos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSDPW_obtenerDetalleAvisos">
+      <soap12:operation soapAction="http://activebs.net/BSDPW_obtenerDetalleAvisos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSDPW_obtenerDetalleHistoricoAvisos">
+      <soap12:operation soapAction="http://activebs.net/BSDPW_obtenerDetalleHistoricoAvisos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="C01MaximaFechaAvisoGenerado">
+      <soap12:operation soapAction="http://activebs.net/C01MaximaFechaAvisoGenerado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="C02MaximaLectura">
+      <soap12:operation soapAction="http://activebs.net/C02MaximaLectura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="C03CalcularConsumoM3">
+      <soap12:operation soapAction="http://activebs.net/C03CalcularConsumoM3" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarAvisoHead">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_ActualizarAvisoHead" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarAvisoDetalle">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_ActualizarAvisoDetalle" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarEstado">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_ActualizarEstado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarDetalleStat">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_ActualizarDetalleStat" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarDetalleStatxNhpf">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_ActualizarDetalleStatxNhpf" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BSHPW_ActualizarHistoricoStatxNhpf">
+      <soap12:operation soapAction="http://activebs.net/BSHPW_ActualizarHistoricoStatxNhpf" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VRLOG_grabarLogERROR">
+      <soap12:operation soapAction="http://activebs.net/VRLOG_grabarLogERROR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W1BSPFM_obtenerDatEmpresa">
+      <soap12:operation soapAction="http://activebs.net/W1BSPFM_obtenerDatEmpresa" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2BSRUT_ObtenerRutas">
+      <soap12:operation soapAction="http://activebs.net/W2BSRUT_ObtenerRutas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3BSCON_obtenerObservacion">
+      <soap12:operation soapAction="http://activebs.net/W3BSCON_obtenerObservacion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4BSLEC_ALecturarxRuta">
+      <soap12:operation soapAction="http://activebs.net/W4BSLEC_ALecturarxRuta" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W5BSLEC_ActualizarEstado">
+      <soap12:operation soapAction="http://activebs.net/W5BSLEC_ActualizarEstado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W6BSLEC_UpdateNewLectura">
+      <soap12:operation soapAction="http://activebs.net/W6BSLEC_UpdateNewLectura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W7BSHPF_obtenerHeaderAviso">
+      <soap12:operation soapAction="http://activebs.net/W7BSHPF_obtenerHeaderAviso" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W8BSHPF_obtenerDetalleAviso">
+      <soap12:operation soapAction="http://activebs.net/W8BSHPF_obtenerDetalleAviso" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W9BSHPF_obtenerHistoricoAviso">
+      <soap12:operation soapAction="http://activebs.net/W9BSHPF_obtenerHistoricoAviso" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarFotoLectura">
+      <soap12:operation soapAction="http://activebs.net/RegistrarFotoLectura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRegistroNcnt">
+      <soap12:operation soapAction="http://activebs.net/ObtenerRegistroNcnt" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRegistroCodf">
+      <soap12:operation soapAction="http://activebs.net/ObtenerRegistroCodf" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerAsociadosDS">
+      <soap12:operation soapAction="http://activebs.net/ObtenerAsociadosDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDeudaSocioDS">
+      <soap12:operation soapAction="http://activebs.net/ObtenerDeudaSocioDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MostrarDeudaSocio">
+      <soap12:operation soapAction="http://activebs.net/MostrarDeudaSocio" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MostrarUltimoPago">
+      <soap12:operation soapAction="http://activebs.net/MostrarUltimoPago" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerConcepto">
+      <soap12:operation soapAction="http://activebs.net/obtenerConcepto" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W0Corte_ObtenerRutas">
+      <soap12:operation soapAction="http://activebs.net/W0Corte_ObtenerRutas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W1Corte_ObtenerRutasSinCortar">
+      <soap12:operation soapAction="http://activebs.net/W1Corte_ObtenerRutasSinCortar" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortes">
+      <soap12:operation soapAction="http://activebs.net/W2Corte_ReporteParaCortes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_MisCortes">
+      <soap12:operation soapAction="http://activebs.net/W2Corte_MisCortes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortesSinObserv">
+      <soap12:operation soapAction="http://activebs.net/W2Corte_ReporteParaCortesSinObserv" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W2Corte_ReporteParaCortesSIG">
+      <soap12:operation soapAction="http://activebs.net/W2Corte_ReporteParaCortesSIG" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_UpdateCorte">
+      <soap12:operation soapAction="http://activebs.net/W3Corte_UpdateCorte" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_UpdateCObserva">
+      <soap12:operation soapAction="http://activebs.net/W3Corte_UpdateCObserva" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W3Corte_GeneraCorte">
+      <soap12:operation soapAction="http://activebs.net/W3Corte_GeneraCorte" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_ReporteParaReconxCpago">
+      <soap12:operation soapAction="http://activebs.net/W4Recox_ReporteParaReconxCpago" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_ReporteParaReconx">
+      <soap12:operation soapAction="http://activebs.net/W4Recox_ReporteParaReconx" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W4Recox_MisReconexiones">
+      <soap12:operation soapAction="http://activebs.net/W4Recox_MisReconexiones" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="W5Recox_UpdateReconexion">
+      <soap12:operation soapAction="http://activebs.net/W5Recox_UpdateReconexion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="O1_obtenerEnInspeccion">
+      <soap12:operation soapAction="http://activebs.net/O1_obtenerEnInspeccion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="M1ImprimirVoto">
+      <soap12:operation soapAction="http://activebs.net/M1ImprimirVoto" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="M2RegistrarVoto">
+      <soap12:operation soapAction="http://activebs.net/M2RegistrarVoto" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDetallexCategoria">
+      <soap12:operation soapAction="http://activebs.net/ObtenerDetallexCategoria" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerEmpresaBSPMEDS">
+      <soap12:operation soapAction="http://activebs.net/obtenerEmpresaBSPMEDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRutasParaSubirCobros">
+      <soap12:operation soapAction="http://activebs.net/ObtenerRutasParaSubirCobros" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerRutasParaSubirCobrosSF">
+      <soap12:operation soapAction="http://activebs.net/ObtenerRutasParaSubirCobrosSF" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D1_obtenerCobFacWeb">
+      <soap12:operation soapAction="http://activebs.net/D1_obtenerCobFacWeb" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D2_obtenerCobDetDS">
+      <soap12:operation soapAction="http://activebs.net/D2_obtenerCobDetDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D3_obtenerCobLotDS">
+      <soap12:operation soapAction="http://activebs.net/D3_obtenerCobLotDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D4_obtenerBajaFacDS">
+      <soap12:operation soapAction="http://activebs.net/D4_obtenerBajaFacDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D5_ActualizaSTAC">
+      <soap12:operation soapAction="http://activebs.net/D5_ActualizaSTAC" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D6_obtenerCobFacSFWeb">
+      <soap12:operation soapAction="http://activebs.net/D6_obtenerCobFacSFWeb" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="D7_obtenerCobDetSFDS">
+      <soap12:operation soapAction="http://activebs.net/D7_obtenerCobDetSFDS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P1_ActualizaEstadoCobrosFecha">
+      <soap12:operation soapAction="http://activebs.net/P1_ActualizaEstadoCobrosFecha" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P2_grabarCobranzaWS">
+      <soap12:operation soapAction="http://activebs.net/P2_grabarCobranzaWS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P2_grabarCobranzaNhpfWS">
+      <soap12:operation soapAction="http://activebs.net/P2_grabarCobranzaNhpfWS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="P3_BorrarMarcaAnuladoWS">
+      <soap12:operation soapAction="http://activebs.net/P3_BorrarMarcaAnuladoWS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="wsBS">
+    <wsdl:port name="wsBSSoap" binding="tns:wsBSSoap">
+      <soap:address location="http://181.115.147.222/wsqrtest/wsbs.asmx" />
+    </wsdl:port>
+    <wsdl:port name="wsBSSoap12" binding="tns:wsBSSoap12">
+      <soap12:address location="http://181.115.147.222/wsqrtest/wsbs.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

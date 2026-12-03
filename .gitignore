@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+*.routerdb
+*.osm.pbf
+uploads/
+appsettings.Development.json
+appsettings.Local.json

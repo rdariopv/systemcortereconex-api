@@ -25,6 +25,7 @@ public sealed class ItineroWarmupService : BackgroundService
 
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
+        await Task.Yield();
         try
         {
             await _routingEngine.InicializarAsync(stoppingToken);

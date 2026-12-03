@@ -53,7 +53,8 @@ public sealed class ItineroRoutingEngineTests
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
         while (dir is not null)
         {
-            if (Directory.Exists(Path.Combine(dir.FullName, "mapas")))
+            var pbf = Path.Combine(dir.FullName, "mapas", "bolivia-latest.osm.pbf");
+            if (File.Exists(pbf))
             {
                 return dir.FullName;
             }

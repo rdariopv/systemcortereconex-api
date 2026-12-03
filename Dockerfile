@@ -1,6 +1,6 @@
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
 WORKDIR /app
-RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates gzip && rm -rf /var/lib/apt/lists/*
 RUN mkdir -p /app/mapas /app/uploads/evidencias
 
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
@@ -16,10 +16,14 @@ RUN dotnet publish src/Api/SystemCorteReconex.Api.csproj -c Release -o /app/publ
 FROM base AS final
 WORKDIR /app
 COPY --from=build /app/publish .
+COPY mapas/bolivia.routerdb.gz /app/mapas/bolivia.routerdb.gz
+RUN gzip -df /app/mapas/bolivia.routerdb.gz
 COPY docker-entrypoint.sh /app/docker-entrypoint.sh
 RUN sed -i 's/\r$//' /app/docker-entrypoint.sh && chmod +x /app/docker-entrypoint.sh
 
 ENV ASPNETCORE_ENVIRONMENT=Production
+ENV DOTNET_gcServer=0
+ENV DOTNET_GCHeapHardLimit=0x19000000
 ENV Itinero__RouterDbPath=/app/mapas/bolivia.routerdb
 ENV Itinero__OsmPbfPath=/app/mapas/bolivia-latest.osm.pbf
 ENV Itinero__CompilarRouterDbSiNoExiste=false

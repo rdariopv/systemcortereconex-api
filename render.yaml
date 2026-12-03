@@ -10,10 +10,26 @@ services:
       - key: ConnectionStrings__DefaultConnection
         sync: false
       - key: Jwt__SigningKey
-        sync: false
+        generateValue: true
+      - key: Jwt__Issuer
+        value: SystemCorteReconex.Api
+      - key: Jwt__Audience
+        value: SystemCorteReconex.Clients
+      - key: Jwt__ExpirationMinutes
+        value: "480"
       - key: SoapInstitutional__EndpointUrl
         value: http://181.115.147.222/wsqrtest/wsbs.asmx
+      - key: SoapInstitutional__IngestaCortesWebMethod
+        value: W2Corte_ReporteParaCortesSIG
       - key: DemoSimulation__Habilitado
         value: "true"
+      - key: DemoSimulation__PeriodoDemo
+        value: "888888"
+      - key: Itinero__RouterDbPath
+        value: /app/mapas/bolivia.routerdb
+      - key: Itinero__CompilarRouterDbSiNoExiste
+        value: "false"
+      - key: Storage__EvidenciasPath
+        value: /app/uploads/evidencias
       - key: ITINERO_ROUTERDB_URL
         sync: false
